@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="type_options">
+        <item>Ingreso</item>
+        <item>Gasto</item>
+        <item>Todos</item>
+    </string-array>
+
+    <string-array name="category_options">
+        <item>Comida</item>
+        <item>Transporte</item>
+        <item>Compras</item>
+        <item>Otros</item>
+    </string-array>
+</resources>

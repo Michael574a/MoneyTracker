@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#6200EE</color>        <!-- Morado principal -->
+    <color name="primaryVariant">#3700B3</color> <!-- Variante más oscura -->
+    <color name="secondary">#03DAC6</color>      <!-- Verde agua secundario -->
+    <color name="secondaryVariant">#018786</color>
+
+    <!-- Fondo -->
+    <color name="background_light">#F5F5F5</color> <!-- Gris muy claro -->
+    <color name="background_dark">#121212</color>  <!-- Fondo oscuro (modo dark) -->
+
+    <!-- Texto -->
+    <color name="primaryText">#212121</color>   <!-- Texto principal oscuro -->
+    <color name="secondaryText">#757575</color> <!-- Texto secundario gris -->
+
+    <!-- Estados -->
+    <color name="error">#B00020</color>         <!-- Rojo para errores -->
+    <color name="success">#4CAF50</color>       <!-- Verde para éxito -->
+    <color name="warning">#FFC107</color>       <!-- Amarillo para advertencias -->
+
+    <!-- Extras -->
+    <color name="grayLight">#BDBDBD</color>     <!-- Gris claro (track de progress) -->
+    <color name="grayDark">#424242</color>      <!-- Gris oscuro -->
+    <color name="green">#2E7D32</color>         <!-- Verde para ingresos -->
+    <color name="red">#C62828</color>           <!-- Rojo para gastos -->
+    <color name="blue">#1976D2</color>
+
+</resources>
